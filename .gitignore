@@ -2,4 +2,4 @@
 .env
 
 # Python dependencies
-requirements.txt
+.venv/
